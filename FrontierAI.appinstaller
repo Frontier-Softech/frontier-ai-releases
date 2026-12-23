@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<AppInstaller xmlns="http://schemas.microsoft.com/appx/appinstaller/2017/2" Uri="https://frontier-softech.github.io/frontier-ai-releases/FrontierAI.appinstaller" Version="2026.8548.3152.0">
-  <MainPackage Name="FrontierSoftech.FrontierAI" Publisher="CN=Frontier Softech" Version="2026.8548.3152.0" ProcessorArchitecture="x64" Uri="https://github.com/Frontier-Softech/frontier-ai-releases/releases/download/fa-v1.0.1/FrontierAI-1.0.1-win-x64.msix" />
+<AppInstaller xmlns="http://schemas.microsoft.com/appx/appinstaller/2017/2" Uri="https://frontier-softech.github.io/frontier-ai-releases/FrontierAI.appinstaller" Version="2026.8551.1579.0">
+  <MainPackage Name="FrontierSoftech.FrontierAI" Publisher="CN=Frontier Softech" Version="2026.8551.1579.0" ProcessorArchitecture="x64" Uri="https://github.com/Frontier-Softech/frontier-ai-releases/releases/download/fa-v1.0.2/FrontierAI-1.0.2-win-x64.msix" />
 </AppInstaller>
